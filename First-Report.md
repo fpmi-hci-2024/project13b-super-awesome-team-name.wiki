@@ -381,19 +381,19 @@
     </li>
   </ol>
   <h3>Распространение ссылки на опросник</h3>
-  <img src="../resources/1.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/1.png" alt="">
   <h3>Результаты опроса</h3>
-  <img src="../resources/2.png" alt="">
-  <img src="../resources/3.png" alt="">
-  <img src="../resources/4.png" alt="">
-  <img src="../resources/5.png" alt="">
-  <img src="../resources/6.png" alt="">
-  <img src="../resources/7.png" alt="">
-  <img src="../resources/8.png" alt="">
-  <img src="../resources/9.png" alt="">
-  <img src="../resources/10.png" alt="">
-  <img src="../resources/11.png" alt="">
-  <img src="../resources/12.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/2.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/3.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/4.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/5.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/6.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/7.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/8.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/9.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/10.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/11.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/12.png" alt="">
   <h1>Анализ результатов опроса по системе онлайн-записи в поликлинику</h1>
   <h3>Общая картина:</h3>
   <ul>
@@ -956,7 +956,7 @@
   </ul>
   <h1>Описание бизнес-процессов</h1>
   <h3>AS-IS диаграмма процесса записи на прием к врачу по телефону</h3>
-  <img src="../resources/diagrams/Диаграмма 1.drawio.png" alt="">
+  <img src="https://github.com/fpmi-hci-2024/project13b-super-awesome-team-name/blob/main/docs/resources/diagrams/Диаграмма 1.drawio.png" alt="">
   <div>Запись на прием по телефону: Пациент звонит в регистратуру, регистратор запрашивает информацию о нем, проверяет наличие свободных талонов, предлагает подходящий вариант и записывает пациента на прием</div>
   <div>Проблемы процесса:</div>
   <ul>
