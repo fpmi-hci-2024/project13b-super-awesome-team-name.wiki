@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Health Clinic appointment application</title>
 </head>
 <body>
   <h1>Hello, Bro!</h1>
